@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.navlogo {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  background: url('flipkart.png') no-repeat center/contain;
+  width: 140px;
+  height: 50px;
+}
+
+.navsearch {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #e0f2f8;
+  border-radius: 5px;
+  margin: 10px;
+  padding: 5px 10px;
+  max-width: 600px;
+}
+
+.search-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.nav-login,
+.navcart,
+.sellrer,
+.more {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.svg-icon,
+.svg-shop {
+  width: 24px;
+  height: 24px;
+}
+
+.category-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 10px;
+  padding: 15px;
+  background: #fff;
+}
+
+.category-box {
+  text-align: center;
+  font-size: 14px;
+}
+
+.category-box img {
+  width: 70px;
+  height: auto;
+}
+
+.slider {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  animation: slide 25s infinite;
+}
+
+.slide {
+  flex: 0 0 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+@keyframes slide {
+  0%,20% { transform: translateX(0); }
+  25%,40% { transform: translateX(-100%); }
+  45%,60% { transform: translateX(-200%); }
+  65%,80% { transform: translateX(-300%); }
+  85%,100% { transform: translateX(-400%); }
+}
+
+.best-of-electronics,
+.Acces,
+.Sports {
+  background: #fff;
+  padding: 15px;
+}
+
+.electronics-slider {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.item {
+  background: #fff;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.item:hover {
+  transform: scale(1.05);
+}
+
+.item img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.item p {
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.item span {
+  font-size: 14px;
+  color: green;
+}
+
+.flipkart-footer-wrapper {
+  background: black;
+  color: white;
+}
+
+.flipkart-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+.footer-column {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin-bottom: 5px;
+}
+
+.footer-column a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.border {
+  border-left: 1px solid #555;
+  padding-left: 20px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  padding: 15px;
+  text-align: center;
+}
+
+.footer-icons {
+  margin-top: 10px;
+}
+
+.footer-icons img {
+  height: 20px;
+  margin: 0 5px;
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navsearch {
+    order: 2;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .nav-right {
+    order: 3;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-top: 5px;
+  }
+
+  .nav-login,
+  .navcart,
+  .sellrer,
+  .more {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navsearch {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .nav-right {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+
+  .nav-login,
+  .navcart,
+  .sellrer,
+  .more {
+    font-size: 14px;
+  }
+
+  .nav-login span,
+  .sellrer span {
+    display: inline;
+  }
+}
